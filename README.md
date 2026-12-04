@@ -35,3 +35,13 @@ This repository provides an end-to-end 3D deep learning pipeline for automated v
 ├── losses/             # Custom Dice-Focal and topology-aware losses
 ├── scripts/            # Training, evaluation, and ONNX export scripts
 └── notebooks/          # 3D visualization and error analysis
+Roadmap
+[ ] Implement DICOM-to-NIfTI preprocessing and isotropic resampling pipeline
+
+[ ] Train baseline 3D U-Net on ToothFairy dataset
+
+[ ] Integrate Swin-UNETR and compare Dice / HD95 metrics
+
+[ ] Export best checkpoint to ONNX and benchmark CPU/GPU inference latency
+
+[ ] Add 3D mesh export (STL) of segmented nerve canal for CAD/CAM viewers
